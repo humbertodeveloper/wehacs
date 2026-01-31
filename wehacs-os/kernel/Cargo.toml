@@ -1,0 +1,7 @@
+[package]
+name = "kernel"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# No dependencies initially to keep it simple, might add 'volatile' later per SPEC
